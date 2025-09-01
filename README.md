@@ -28,7 +28,7 @@ This MCP server provides a comprehensive set of tools for interacting with the A
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/apollo-io-mcp-server.git
+git clone https://github.com/Spectryll407/apollo-mcp.git
 cd apollo-io-mcp-server
 
 # Install dependencies
